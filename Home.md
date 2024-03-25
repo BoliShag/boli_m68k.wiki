@@ -1,6 +1,9 @@
 # My Playground for the [rosco_m68k](https://github.com/rosco-m68k/rosco_m68k) 
 
-The general setup I use is to clone the github onto a Windows folder (i.e. C:\dev\Git).
+The general setup is Windows 10 and Wsl 1 and to clone the github into a Windows folder (i.e. C:\dev\Git).
+
+I followed the toolchain.md non-homebrew install steps substituting newer versions of gcc and binutils.
+
 
 WSL bash terminal: cd to it 
 ```  
